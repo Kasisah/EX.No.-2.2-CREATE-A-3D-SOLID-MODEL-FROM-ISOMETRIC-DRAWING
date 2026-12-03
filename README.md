@@ -1,112 +1,109 @@
 # EX.No.-2.2 CREATE A 3D SOLID MODEL FROM ISOMETRIC DRAWING
-## Date :
+## Date :14-10-26
 
-## AIM: 
+AIM: To create a 3D model from the given isometric drawing using fusion 360 tool.
+REQUIREMENTS: 
+● Autodesk fusion 360
+● Windows 10 
+● 16 GB of RAM (integrated graphics recommend 2 GB or more)
+● 2.5 Mbps or faster download; 500 Kbps or faster upload
 
-To create a 3Dmodel from the given isometric drawing using fusion 360 tool. 
+PROCEDURE: 
+Step-1: Start Sketch command and Select the Plane   
+1. Open Autodesk Fusion 360.
+2. Create a new design file.
+3. Click on Create Sketch
 
-## REQUIREMENTS:
-1. Autodesk fusion 360
-2. Windows 10
-3. 16 GB of RAM (integrated graphics recommend 1 GB or more)
-4. 2.5 Mbps or faster download; 500 Kbps or faster upload 
+<img width="99" height="124" alt="Screenshot 2026-12-03 184258" src="https://github.com/user-attachments/assets/3016de73-3ae5-4796-8f1d-3a8499cda574" />
 
-## STEP-2:  Select the Sketch Plane
- Select the TOP (XY) Plane
+4. Select the Top(XY) Plane.
+ Step-2: Create the Slot
+1. Select the Slot  > Center to Center Slot  tool from the Sketch toolbar.
+2. Draw the slot with the distance between the points as 56mm.
+3. Set the slot radius to 18mm.
+4. Select Circle > Center Diameter Circle
+5.  Draw two circles of diameter 16mm with the two points on the slot as center. 6. Click Finish Sketch
+6. Click Finish Sketch
+<img width="101" height="135" alt="Screenshot 2026-12-03 184536" src="https://github.com/user-attachments/assets/8ba179dd-2a30-4bf1-8792-9028df05a55d" />
 
-## STEP-3: Create a Sketch 
-1.  Select Sketch > Rectangle > Center Rectangle.
-2.  Now hover over the origin (center) of the sketch. You should see the cursor snap to this location.
-3.  Click once to begin placing the rectangle.
-4.  Type the Tab button and enter the values 56 mm and 18mm for the width and height respectively.
-5.  Select Sketch > Arc > Center point arc.
-6.  Click again to place the value (Both end of the sketch). You should see the cursor snap to this location
-7.  Type the Tab button and enter the values R 18mm
-8.  Select Sketch > circle > Center point circle.
-9.  Click again to place the value (Both side of the sketch). You should see the cursor snap to this location
-10. Type the Tab button and enter the values dia 16mm
-11. Click again to place the sketch.
-12. Click Finish Sketch after completing.
-
-## STEP-4: Extrude Sketch in XY Plane
-1.	Select Extrude.
-2.	Select the sketch.
-3.	Click again to place the value.
-4.	Type in the value of 8mm. 
-5.	Press ENTER to accept the value.
-
-## STEP-5:  Start the sketch command
-   Select Sketch > Create Sketch.
-
-## STEP-6: Select the Sketch Plane
-	Select the TOP SURFACE of the 3D block 
+Step-3: Extrude the Slot  
+1. Select the Extrude command from the Solid toolbar.
+2. Select the sketch of the region between the slot and the circles  .
+3. Enter the extrusion distance as 8mm.
+4. Press Enter to complete the extrusion.
   
-## STEP-7: Create a RECTANGLE 
-1.	Select Sketch > RECTANGLE  > CENTER RECTANGLE.
-2.	Now hover over the origin (center) of the sketch. You should see the cursor snap to this location.
-3.	Click once to begin placing the RECTANGLE.
-4.	Type the Tab button and enter the values 40mm and 10mm for the width and height respectively
-5.	Click again to place the RECTANGLE.
-6.	Click Finish Sketch after completing.
+ Step-4: Create a New Sketch 
+1. Select Create Sketch from the toolbar to begin another sketch.
+2. Select the top surface of the slot as the sketch plane.
 
-## STEP-8:  Extrude RECTANGLE 
-1.	Select Extrude.
-2.	Select the Rectangle sketch.
-3.	Click again to place the value.
-4.	Type in the value of 32mm. 
-5.	Press ENTER to accept the value.
+Step-5: Draw the rectangular portion 
+1. Select the Rectangle  tool.
 
-## STEP-9: Create a TRIANGLE 
-1.	Select Sketch > TRIANGLE > CENTER TRIANGLE .
-2.	Now hover over the origin (center) of the sketch. You should see the cursor snap to this location.
-3.	Click once to begin placing the TRIANGLE.
-4.	Type the Tab button and enter the values 32mm and 12mm for the width and height respectively
-5.	Click again to place the TRIANGLE.
-6.	Click Finish Sketch after completing.
+2. Draw a Rectangle at the top of the slot surface.
+3. Set the length to 40mm and the width to 10mm.
+4. Draw another rectangle of width 12mm forming a T shape across the slot surface.
+5. Click Finish Sketch.
 
-## STEP-10:  Extrude TRIANGLE
-1.	Select Extrude.
-2.	Select the TRIANGLE sketch.
-3.	Click again to place the value.
-4.	Type in the value of 6mm in both direction option. 
-5.	Press ENTER to accept the value.
+Step-6: Extrude the Profile 
+1. Select the Extrude command from the Solid toolbar.
+  
+2. Select the rectangular sketch.
 
-## STEP-11: Create a PENTAGON 
-1.	Select Sketch > polygon > circumscribed polygon.
-2.	Now hover over the origin (center) of the sketch. You should see the cursor snap to this location.
-3.	Click once to begin placing the polygon.
-4.	Type the Tab button and enter the values 40mm and 30mm, for the width and height respectively and Choose 3 Side
-5.	Click again to place the polygon.
-6.	Click Finish Sketch after completing.
+3. Enter 32mm as the extrusion distance.
 
-## STEP-12: Extrude PENTAGON
-1.	Select Extrude.
-2.	Select the PENTAGON sketch.
-3.	Click again to place the value.
-4.	Type in the value of 10mm. 
-5.	Press ENTER to accept the value.
+4. Press Enter to complete the extrusion
 
-## STEP-13: Create a CIRCLE 
-1.	Select Sketch > CIRCLE > CENTER CIRCLE.
-2.	Now hover over the origin (Pentagan end side) of the sketch. You should see the cursor snap to this location.
-3.	Click once to begin placing the CIRCLE.
-4.	Type the Tab button and enter the value DIA 30mm and 20mm, inner and outer diameter respectively .
-5.	Click again to place the circle.
-6.	Click Finish Sketch after completing.
+<img width="82" height="152" alt="Screenshot 2026-12-03 185015" src="https://github.com/user-attachments/assets/e1353cba-00b6-4593-b551-6e93921864a1" />
 
-## STEP-14:  Extrude CIRCLE 
-1.	Select Extrude.
-2.	Select the pentogan sketch.
-3.	Click again to place the value.
-4.	Type in the value of 10mm on both side. 
-5.	Press ENTER to accept the value.
+Step-7: Chamfer 
+1. Select the Chamfer command from the Solid toolbar.
+2. Select Equal distance chamfer
+3. Click on the edge of the rectangular needed to chamfer.
+4. Drag the arrow up to the required distance.
+5. Press Enter to apply the chamfer
 
-## INPUT:
-![image](https://user-images.githubusercontent.com/113594316/198523331-05ace360-502b-4569-b9b4-31c60e3cd554.png)
+<img width="82" height="150" alt="Screenshot 2026-12-03 185159" src="https://github.com/user-attachments/assets/48d3f30b-8e9e-4dbc-884e-07ad582efddf" />
 
-Output:
+Step-8:  Create a New Sketch
+1. Select Sketch > Create Sketch.
+2. Choose the top surface of the rectangular profile.
+3. Select Circle > Center Diameter Circle.
+4. Draw concentric circles of diameters 30 mm and 20mm at a point as center which is 32mm away from the rectangular profile. 5. Draw two lines on the both sides of the rectangular profile using the line tool.
+6. Click Constraints > Tangent , Select those lines, and the 30mm diameter circle to tangent those lines on both sides of the circle .
+7. Click Finish Sketch.
+
+Step-9: Extrude the Profile 
+1. Select the Extrude command from the Solid toolbar.
+2. Select the sketch of the profile except the 20mm diameter circle.
+3. Set the Extrusion distance to 10mm.
+4. Press Enter.
+5. Again Select the Extrude command from the Solid toolbar.
+6. Select the region between the 20mm and 30mm diameter circles.
+7. Set the Extrusion distance to 10mm.
+8. Press Enter to complete the extrusion.
+
+Step-10: Create drawing file 
+1. Click File > New > Drawing
+2. Place the required views of the projection.
+3. Mark the dimensions
+
+
+
+
+
+
+ 
+   
+
+
+
+## OUTPUT
+<img width="346" height="242" alt="Screenshot 2026-12-03 185833" src="https://github.com/user-attachments/assets/a1f1ce0a-3f81-4a37-a1ec-0d47478a31db" />
+<img width="345" height="253" alt="Screenshot 2026-12-03 185843" src="https://github.com/user-attachments/assets/f30835a8-3628-49d4-88c7-c9a9af811c2e" />
+
+
+
 
 ## RESULT: 
-Thus, the 3D model is created from given isometric drawing.
-
+ Thus, the 3D model is created from given isometric drawing.
 
